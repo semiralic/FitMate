@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Gym App",
+    "slug": "gym-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "package": "com.semiralic.gymapp" },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Kamera je potrebna za skeniranje QR koda pri ulasku u teretanu."
+        }
+      ],
+      "expo-secure-store",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "eb086c76-d5b0-425d-9b1c-c9578dc9ce29"
+      }
+    }
+  }
+}
